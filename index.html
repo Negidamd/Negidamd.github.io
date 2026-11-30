@@ -739,6 +739,8 @@
         .fw-media.fw-logo::after { display: none; }
         .fw-media.fw-logo img { width: 78%; height: auto; padding: 0; filter: none; }
         .fw-item:hover .fw-media.fw-logo img { transform: scale(1.03); }
+        .fw-media.fw-logo-red { background: linear-gradient(180deg, #9b2d24 0%, #7c1f19 100%); border-color: transparent; }
+        @media print { .fw-media.fw-logo-red { background: #fff !important; } .fw-media.fw-logo-red img { filter: invert(1) !important; } }
         .conf-photo figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: .9rem .8rem .55rem; font-size: .75rem; font-weight: 600; color: #fff;
             background: linear-gradient(transparent, rgba(0,0,0,.7)); }
         @media (hover: none) { .fw-media img, .conf-photo img { filter: none; } }
@@ -1223,8 +1225,8 @@
                     </div>
                 </article>
                 <article class="fw-item" data-method="global" data-status="published">
-                    <a class="fw-media fw-logo" href="https://doi.org/10.1038/s41591-026-04600-6" target="_blank" rel="noopener" aria-label="Read the article in Nature Medicine">
-                        <img src="assets/featured/nature_medicine_logo.svg" alt="Nature Medicine logo" loading="lazy">
+                    <a class="fw-media fw-logo fw-logo-red" href="https://doi.org/10.1038/s41591-026-04600-6" target="_blank" rel="noopener" aria-label="Read the article in Nature Medicine">
+                        <img src="assets/featured/nature_medicine_logo_white.svg" alt="Nature Medicine logo" loading="lazy">
                     </a>
                     <div class="fw-text">
                         <h3>TBI mortality across 29 countries does not follow a development gradient</h3>
@@ -2180,5 +2182,6 @@
             secs.forEach(s => spy.observe(s));
         })();
     </script>
+<script data-goatcounter="https://ahmednegida.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
